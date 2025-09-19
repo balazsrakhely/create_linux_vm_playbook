@@ -1,0 +1,10 @@
+---
+- name: Create new linux vm
+  hosts: localhost
+  gather_facts: no
+  become: no
+
+  tasks:
+    - name: Create new linux vm
+      ansible.builtin.include_role:
+        name: create_linux_vm

@@ -1,0 +1,7 @@
+---
+roles:
+  - name: create_linux_vm
+    src: https://github.com/balazsrakhely/create_linux_vm_role
+
+collections:
+  - name: community.vmware
